@@ -1,4 +1,4 @@
-Commands: 
+`Commands: 
 ^*^*op: Ops a player, or you if no player is specified.
 ^*^*deop: Deops a player, or you if no player is specified.
 ^*^*opall: Ops all players online.
@@ -27,4 +27,4 @@ Commands:
 ^*^*anticmd: Prevents any regular command from being executed. (Poisoned commands will still work) Players can still execute commands.
 ^*^*smite: Trolls a player by smiting and giving various effects.
 ^*^*mobblitz: Sends a whole bunch of hostile mobs to a specified player.
-^*^*ride: Allows you or the first player to ride the second player. (ride <passenger>, ride <passenger> <host>)
+^*^*ride: Allows you or the first player to ride the second player. (ride <passenger>, ride <passenger> <host>)`
